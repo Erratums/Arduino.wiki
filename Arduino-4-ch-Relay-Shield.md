@@ -21,4 +21,4 @@ You can control the relay using Arduino digital output 4-7 as below
 ### Sample Code
 You can get sample code from our [Github repository](https://github.com/Erratums/Arduino/tree/master/4CH-Relay-Shield)
 
-[Download sample code](https://github.com/Erratums/Arduino/tree/master/4CH-Relay-Shield/Basic.ino)
+[Download sample code](https://github.com/Erratums/Arduino/blob/master/4CH-Relay-Shield/Basic/Basic.ino)
