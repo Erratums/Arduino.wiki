@@ -16,4 +16,9 @@ You can control the relay using Arduino digital output 4-7 as below
 |D4|Relay 4 [COM4]|
 |D5|Relay 3 [COM3]|
 |D6|Relay 2 [COM2]|
-|D7|Relay 1 [COM1]|
+|D7|Relay 1 [COM1]|          
+
+### Sample Code
+You can get sample code from our [Github repository](https://github.com/Erratums/Arduino/tree/master/4CH-Relay-Shield)
+
+[Download sample code](https://github.com/Erratums/Arduino/tree/master/4CH-Relay-Shield/Basic.ino)
