@@ -6,8 +6,10 @@
 
 ## About Arduino 4 ch Relay Shield
 * Operation voltage: 5V dc
-* Max Load: 10A 250v
+* Max Load: 10A 250v      
+
 You can control the relay using Arduino digital output 4-7 as below 
+> Low signal turn off relay and high signal turn on rela
 
 |Arduino Digital Pin|Relay COM|
 |-|-|
