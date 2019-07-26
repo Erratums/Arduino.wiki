@@ -20,5 +20,5 @@
 ## Other Related Modules         
 ||
 |-|
-|[![](https://github.com/Erratums/Arduino/blob/master/images/fpm10a.png)]()|
+|[![](https://github.com/Erratums/Arduino/blob/master/images/fpm10a.png)](https://github.com/Erratums/Arduino/wiki/How-to-use-FPM10A-Fingerprint-Sensor)|
 |**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=92), [Amazon](https://www.amazon.in/dp/B07VD144QN?m=A3HAGIAPX2OISQ)|
