@@ -15,4 +15,10 @@
 ||||
 |-|-|-| 
 |[![](https://github.com/Erratums/Arduino/blob/master/images/arduino_wifi_shield.png)](https://github.com/Erratums/ESP8266/wiki/ESP8266-WiFi-Shield-for-Arduino)|[![](https://github.com/Erratums/Arduino/blob/master/images/arduino_battery_shield.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=84)|[![](https://github.com/Erratums/Arduino/blob/master/images/arduino_relay_shield.png)](https://github.com/Erratums/Arduino/wiki/Arduino-4-ch-Relay-Shield)|
-|**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=83), [Amazon](https://www.amazon.in/dp/B07SKJP6YS?m=A3HAGIAPX2OISQ)|**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=84), [Amazon](https://www.amazon.in/dp/B07SMPBNCG?m=A3HAGIAPX2OISQ)|**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=85), [Amazon](https://www.amazon.in/dp/B07SGHY4LH?m=A3HAGIAPX2OISQ)|
+|**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=83), [Amazon](https://www.amazon.in/dp/B07SKJP6YS?m=A3HAGIAPX2OISQ)|**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=84), [Amazon](https://www.amazon.in/dp/B07SMPBNCG?m=A3HAGIAPX2OISQ)|**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=85), [Amazon](https://www.amazon.in/dp/B07SGHY4LH?m=A3HAGIAPX2OISQ)|         
+
+## Other Related Modules         
+||
+|-|
+|[![](https://github.com/Erratums/Arduino/blob/master/images/fpm10a.png)]()|
+|**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=92), [Amazon](https://www.amazon.in/dp/B07VD144QN?m=A3HAGIAPX2OISQ)|
