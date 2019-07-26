@@ -6,8 +6,10 @@
 * [Buy from Amazon](https://www.amazon.in/s?me=A3HAGIAPX2OISQ)
 
 ## Arduino Based Boards   
-[![Mega Pro MIni](https://github.com/Erratums/Arduino/blob/master/images/arduino_mega_pro_mini.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=71)     [![Arduino Uno](https://github.com/Erratums/Arduino/blob/master/images/arduino_uno.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=77)     [![Arduino Nano](https://github.com/Erratums/Arduino/blob/master/images/arduino_nano.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=72)      
-> Click on image to buy online
+||||
+|-|-|-|
+|[![Mega Pro MIni](https://github.com/Erratums/Arduino/blob/master/images/arduino_mega_pro_mini.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=71)|[![Arduino Uno](https://github.com/Erratums/Arduino/blob/master/images/arduino_uno.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=77)|[![Arduino Nano](https://github.com/Erratums/Arduino/blob/master/images/arduino_nano.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=72)|
+|**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=71), [Amazon](https://www.amazon.in/dp/B07PFNC7XK?m=A3HAGIAPX2OISQ)|**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=77), [Amazon](https://www.amazon.in/dp/B07QJVSF61?m=A3HAGIAPX2OISQ)|**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=72), [Amazon](https://www.amazon.in/dp/B07PK2BTLQ?m=A3HAGIAPX2OISQ)|
 
 ## Learn more about Arduino based modules/shields    
 [![](https://github.com/Erratums/Arduino/blob/master/images/arduino_wifi_shield.png)](https://github.com/Erratums/ESP8266/wiki/ESP8266-WiFi-Shield-for-Arduino)     [![](https://github.com/Erratums/Arduino/blob/master/images/arduino_battery_shield.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=84)     [![](https://github.com/Erratums/Arduino/blob/master/images/arduino_relay_shield.png)](https://github.com/Erratums/Arduino/wiki/Arduino-4-ch-Relay-Shield)    
