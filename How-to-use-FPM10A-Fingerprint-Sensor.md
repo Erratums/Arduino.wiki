@@ -16,3 +16,19 @@
 * Search time: < 1.0 seconds (1:500, mean)
 * PC interface: UART (TTL logic level) or USB2.0 / USB1.1
 * Communication baud rate (UART): (9600 X N) bps where N = 1 ~ 12 (default value N = 6, ie 57600bps)
+
+## How to use ?   
+> We provide a sample Arduino code, which can be used to test/learn the working of FPM10A. This code is tested on `Arduino Uno`  
+
+### Installing Fingerprint library
+_To interface FPM10A with Arduino, we need to install fingerprint library_     
+
+[![](https://github.com/Erratums/Arduino/blob/master/images/arduino-install-fingerprint-library.png)](https://github.com/Erratums/Arduino/blob/master/images/arduino-install-fingerprint-library.png)
+     
+### Configure with Arduino    
+FPM10A has 6 pins, in which we will be using 4 of them 
+* Ground
+* Rx [To be connected to pin 3 of Arduino]
+* Tx [To be connected to pin 2 of Arduino]
+* Vcc [3.3v - 6v]
+> In the sample code, we are using SoftwareSerial [Rx: 2; Tx: 3] so that the normal Serial pins Rx and Tx is free for debug. 
