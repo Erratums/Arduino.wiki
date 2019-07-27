@@ -30,5 +30,9 @@ FPM10A has 6 pins, in which we will be using 4 of them
 * Ground
 * Rx [To be connected to pin 3 of Arduino]
 * Tx [To be connected to pin 2 of Arduino]
-* Vcc [3.3v - 6v]
+* Vcc [3.3v - 6v]     
+
+> This is how we connect the FPM10A to Arduino for testing     
+
+[![](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-pin-connect.jpg)](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-pin-connect.jpg)     [![](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-arduino-connection.jpg)](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-arduino-connection.jpg)
 > In the sample code, we are using SoftwareSerial [Rx: 2; Tx: 3] so that the normal Serial pins Rx and Tx is free for debug. 
