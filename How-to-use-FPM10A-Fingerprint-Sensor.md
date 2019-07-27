@@ -34,7 +34,8 @@ FPM10A has 6 pins, in which we will be using 4 of them
 
 > This is how we connect the FPM10A to Arduino for testing     
 
-[![](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-pin-connect.jpg)](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-pin-connect.jpg)     [![](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-arduino-connection.jpg)](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-arduino-connection.jpg)
+[![](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-pin-connect.jpg)](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-pin-connect.jpg)|[![](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-arduino-connection.jpg)](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-arduino-connection.jpg)
+-|-
 
 *** 
 Now we can upload the sample code to Arduino
