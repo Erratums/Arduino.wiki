@@ -35,4 +35,12 @@ FPM10A has 6 pins, in which we will be using 4 of them
 > This is how we connect the FPM10A to Arduino for testing     
 
 [![](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-pin-connect.jpg)](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-pin-connect.jpg)     [![](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-arduino-connection.jpg)](https://github.com/Erratums/Arduino/blob/master/images/fpm10a-arduino-connection.jpg)
-> In the sample code, we are using SoftwareSerial [Rx: 2; Tx: 3] so that the normal Serial pins Rx and Tx is free for debug. 
+
+*** 
+Now we can upload the sample code to Arduino
+### Sample Code
+> In the sample code, we are using SoftwareSerial [Rx: 2; Tx: 3] so that the normal Serial pins Rx and Tx is free for debug       
+
+You can get sample code from our [Github repository](https://github.com/Erratums/Arduino/blob/master/Fingerprint/FPM10A)
+
+[Download sample code](https://github.com/Erratums/Arduino/blob/master/Fingerprint/FPM10A/Basic/Basic.ino)     
