@@ -3,7 +3,7 @@
 
 ** Buy Online Now     
  * [[https://erratums.com/ocart2/][Buy from our store]]
- * [[https://www.amazon.in/s?me=A3HAGIAPX2OISQ][Buy from Amazon]]
+ * [[https://amazon.in/erratumsolutions][Buy from Amazon]]
 
 ** Arduino Based Boards   
 |[[https://erratums.com/ocart2/index.php?route=product/product&product_id=71][https://github.com/Erratums/Arduino/blob/master/images/arduino_mega_pro_mini.png]]|[[https://erratums.com/ocart2/index.php?route=product/product&product_id=77][https://github.com/Erratums/Arduino/blob/master/images/arduino_uno.png]]|[[https://erratums.com/ocart2/index.php?route=product/product&product_id=72][https://github.com/Erratums/Arduino/blob/master/images/arduino_nano.png]]|
